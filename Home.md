@@ -2,7 +2,7 @@
 ## Student ID: 22137731
 
 ## Course: Cyber Security
-I'm interested in Python, HTML, PHP, SQL, JavaScript.
+I'm interested in Python, HTML, PHP, SQL, JavaScript, Java, and others.
 
 ## CO452 Lesson : Fri 13:00 Derek
 1. [App21-01-Enrollments](https://github.com/BNU-CO452/bluej-apps21-Renato-Martins/tree/master/app211-enrollments)   
