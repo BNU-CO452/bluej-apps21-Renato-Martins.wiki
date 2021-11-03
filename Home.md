@@ -4,7 +4,7 @@
 ## Course: Cyber Security
 I'm interested in Python, HTML, PHP, SQL, JavaScript, Java, and others.
 
-## CO452 Lesson : Fri 13:00 Derek
+## CO452 Lesson : Wed 09:00 Nick
 1. [App21-01-Enrollments](https://github.com/BNU-CO452/bluej-apps21-Renato-Martins/tree/master/app211-enrollments)   
 2. [App21-02-Grades](https://github.com/BNU-CO452/bluej-apps21-Renato-Martins/tree/master/app212-grades)   
 3. [App21-03-Products](https://github.com/BNU-CO452/bluej-apps21-Renato-Martins/tree/master/app213-products)
